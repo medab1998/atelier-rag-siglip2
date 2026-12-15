@@ -1,15 +1,17 @@
-# Environment variables
-.env
-.env.*
-!.env.example
-
-# Python
+# Environnement Python
+.venv/
 __pycache__/
 *.pyc
-.venv/
 
-# Streamlit
-.streamlit/secrets.toml
+# Variables sensibles
+.env
+.env.*
 
-# Vector database
+# IDE
+.vscode/
+
+# Bases vectorielles générées
 chroma_db/
+
+# Fichiers système
+.DS_Store
